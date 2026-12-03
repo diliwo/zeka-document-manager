@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Src/DocumentManager.API/DocumentManager.API.csproj" Id="1b250348-4132-463b-a8bc-6542f3b7f388" />
+    <Project Path="Src/DocumentManager.Application/DocumentManager.Application.csproj" Id="6b2eabea-e815-4657-996e-e797c72796d4" />
+    <Project Path="Src/DocumentManager.Contracts/DocumentManager.Contracts.csproj" Id="f33eba5f-ae59-4fa4-afe0-675b48eadcb0" />
+    <Project Path="Src/DocumentManager.Domain/DocumentManager.Domain.csproj" Id="cb5c9b33-6d40-4cd8-a484-3f34b50ac9ec" />
+    <Project Path="Src/DocumentManager.Infrastructure/DocumentManager.Infrastructure.csproj" Id="a359eae9-850b-44c1-a09c-795ed84650c5" />
+    <Project Path="Src/DocumentManager.Sdk/DocumentManager.Sdk.csproj" Id="37042d65-9a5c-49fc-8d3b-dced3d76f6be" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/DocumentManager.Domain.Tests/DocumentManager.Domain.Tests.csproj" Id="0dcb3eac-9a78-4097-899d-9af5c78f18bd" />
+    <Project Path="Tests/DocumentManager.Infrastructure.Tests/DocumentManager.Infrastructure.Tests.csproj" Id="a6be73f8-f0b6-4ced-9318-cb71d39f7b5f" />
+  </Folder>
+</Solution>
