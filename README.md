@@ -1,6 +1,6 @@
 # zeka-document-manager
 
-A standalone, reusable document management microservice built with .NET and Clean Architecture, designed to centralize document management across multiple applications and eventually replace Zeka's embedded document management functionality.
+A standalone, reusable document management microservice built with .NET and Clean Architecture, designed to centralize document management across multiple applications.
 
 **Document Lifecycle**
 - Document upload, retrieval, download, replacement and deletion.
